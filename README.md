@@ -71,5 +71,10 @@ dotnet run --project src/Presentation/Pentatomic.Api
 
 Need dedicated ASP.NET Core engineering teams or enterprise legacy .NET Framework modernization?
 - **Pillar Guide**: [ASP.NET Core Development Services](https://pentatomicsolutions.in/services/dotnet-development-services/)
+- **Architecture Guides**:
+  - [Strangler Fig Pattern: Refactoring Legacy Monoliths in .NET & AWS](https://pentatomicsolutions.in/strangler-fig-pattern-refactoring-legacy-monoliths-dotnet-aws/)
+  - [Transactional Outbox Pattern in .NET 9 & AWS](https://pentatomicsolutions.in/transactional-outbox-pattern-dotnet-9-aws/)
+  - [Preventing Cache Stampedes with .NET 9 HybridCache & AWS ElastiCache](https://pentatomicsolutions.in/distributed-cache-stampede-dotnet-9-hybridcache-aws/)
+  - [Cloud Cost Optimization with .NET 9 Native AOT & AWS Graviton](https://pentatomicsolutions.in/cloud-cost-optimization-dotnet-9-native-aot-aws-graviton/)
 - **Technical Inquiries**: reachus@pentatomicsolutions.in
 - **Direct WhatsApp**: [+91 93168 17687](https://wa.me/919316817687)
